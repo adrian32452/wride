@@ -2,15 +2,15 @@
   "d": 18,
   "date": "2026-11-29",
   "mode": "bal",
-  "issued": "2026-11-28T06:55:00+01:00",
-  "summary": "On Sundays the Mezquita-Catedral is closed to tourist visits from about 11:30 to 15:00 for Mass, exactly when the plan has you in Córdoba (13:00–14:00), so change the Córdoba stop. Weather is dry and sunny with light wind, and it is general election day (no driving restrictions).",
+  "issued": "2026-11-28T17:55:00+01:00",
+  "summary": "On Sundays the Mezquita-Catedral is closed to tourist visits from about 11:30 to 15:00 for Mass, exactly when the plan has you in Córdoba (13:00–14:00), so change the Córdoba stop. Weather is dry and calm (7–18 °C), and it is general election day, with no driving restrictions.",
   "items": [
     {
       "cat": "event",
       "sev": "warn",
       "where": "Córdoba, Mezquita-Catedral",
       "title": "Mezquita closed to visitors at midday on Sunday",
-      "detail": "Sunday tourist visits run about 08:30–11:30 and 15:00–18:00, with Masses at midday, so a 13:00–14:00 stop will not get inside. Either swap the order (Córdoba first, arriving before 11:00, then Antequera by 14:15) or stay in Córdoba until 15:00 and leave about an hour later; otherwise see only the outside and the Patio de los Naranjos.",
+      "detail": "Sunday tourist visits run about 08:30–11:30 and 15:00–18:00, with Masses at midday, so a 13:00–14:00 stop will not get inside. Either swap the order (Córdoba first, arriving before 11:00, then Antequera by 14:15) or stay in Córdoba until 15:00 and leave about an hour later; otherwise see only the outside and the Patio de los Naranjos. Check the official hours tool for the day before going.",
       "url": "https://www.turismodecordoba.org/84/gdocumental/l2_a3_c1/Horarios.pdf",
       "src": "Turismo de Córdoba"
     },
@@ -55,7 +55,7 @@
     {
       "place": "Málaga Airport",
       "date": "2026-11-29",
-      "tmin": 8,
+      "tmin": 9,
       "tmax": 18,
       "sky": "partly cloudy",
       "precip": "none",
@@ -64,11 +64,11 @@
     {
       "place": "Villanueva del Rosario (Las Pedrizas)",
       "date": "2026-11-29",
-      "tmin": 6,
-      "tmax": 16,
-      "sky": "cloudless",
+      "tmin": 9,
+      "tmax": 15,
+      "sky": "high cloud",
       "precip": "none",
-      "wind": "S 15 km/h"
+      "wind": "light, gusts up to 17 km/h"
     },
     {
       "place": "Lucena (A-45 north)",

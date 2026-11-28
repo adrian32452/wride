@@ -6,8 +6,8 @@
     {
       "id": "medinaceli",
       "level": "watch",
-      "note": "Fog patches possible early; slow down and use dipped lights.",
-      "what": "mist, 3–4 °C, humidity 100%, dry, NW 12 km/h, gusts 22 km/h; 10–11 °C on return",
+      "note": "Mist possible early; use dipped lights and slow down.",
+      "what": "overcast, 3–4 °C, humidity 100%, dry, NW 12 km/h, gusts 22 km/h; 10–11 °C on the return",
       "when": "09:50"
     },
     {
@@ -18,26 +18,26 @@
       "when": "10:45"
     }
   ],
-  "issued": "2026-11-28T06:45:00+01:00",
+  "issued": "2026-11-28T17:45:00+01:00",
   "legs": [
     {
       "kind": "mw",
       "note": "Slow down in fog; watch for frost on shaded bridges.",
       "precip": "none",
       "risk": "watch",
-      "sky": "overcast, mist on the high plateau",
+      "sky": "fog near Madrid, overcast and misty on the plateau",
       "t": "08:30",
       "temp": "1–6",
       "to": "Daroca",
-      "vis": "mist or fog patches possible near Medinaceli and Daroca",
-      "wind": "light NE to NW, gusts up to 23 km/h"
+      "vis": "fog patches possible near Madrid, Medinaceli and Daroca",
+      "wind": "light NW, gusts up to 23 km/h"
     },
     {
       "kind": "mw",
       "note": "",
       "precip": "none",
       "risk": "ok",
-      "sky": "partly cloudy to high cloud, overcast near Madrid",
+      "sky": "partly cloudy to high cloud, cloudy near Madrid",
       "t": "12:20",
       "temp": "8–15",
       "to": "Alcalá de Henares",
@@ -49,12 +49,12 @@
       "note": "",
       "precip": "none",
       "risk": "ok",
-      "sky": "overcast",
+      "sky": "cloudy",
       "t": "15:50",
       "temp": "9",
       "to": "Madrid Airport",
       "vis": "good",
-      "wind": "light NE"
+      "wind": "calm"
     }
   ],
   "mode": "forecast",
@@ -63,18 +63,18 @@
       "name": "Madrid Airport",
       "precip": "none",
       "role": "start",
-      "sky": "overcast",
+      "sky": "fog 09:00–10:00, then cloudy",
       "tmax": 9,
       "tmin": 5,
-      "wind": "NE 8 km/h, gusts up to 16 km/h"
+      "wind": "calm, about 4 km/h"
     },
     {
       "name": "Medinaceli",
       "precip": "none",
       "role": "scenic",
-      "sky": "mist early, then overcast, high cloud from 13:00",
+      "sky": "overcast early, high cloud from 13:00",
       "tmax": 11,
-      "tmin": 2,
+      "tmin": 3,
       "wind": "NW 11–14 km/h, gusts up to 23 km/h"
     },
     {
@@ -90,36 +90,36 @@
       "name": "Madrid Airport",
       "precip": "none",
       "role": "overnight",
-      "sky": "overcast",
+      "sky": "cloudy, fog returning from 21:00",
       "tmax": 9,
       "tmin": 5,
-      "wind": "light NE"
+      "wind": "calm"
     }
   ],
   "route": "fast",
-  "source": "AEMET",
-  "summary": "Dry, overcast Saturday with a cold, misty start (Medinaceli 2–4 °C, humidity 100% until 10:00; Daroca 1 °C at dawn), then 8–15 °C; AEMET has no warnings for Soria today. The AEMET hourly page for Daroca was stale and discarded (daily table used), and yr.no's Madrid page was stale (27 Nov), so AEMET Madrid was used for the airport.",
-  "sunset": "Overcast over Madrid around sunset (17:50), about 9 °C, damp.",
+  "source": "AEMET and yr.no",
+  "summary": "Dry, overcast Saturday with a cold, misty start (Medinaceli 3–4 °C at 100% humidity until 10:00, Daroca about 1 °C at dawn, fog at Madrid Airport 09:00–10:00), then 8–15 °C; AEMET has no warnings for Soria today. The AEMET hourly page for Daroca was stale (ends 06:00 today) and was discarded; the daily table was used.",
+  "sunset": "Cloudy over Madrid around sunset (17:50), about 9 °C, fog forming later in the evening.",
   "verdict": {
     "level": "watch",
-    "text": "Damp, grey start: 3–4 °C with mist and humidity near 100% on the A-2 at Medinaceli around 09:00–10:00, and about 1 °C at dawn around Daroca, so fog patches or a little frost are possible on the outbound drive. Dry all day, light wind; 8–11 °C on the return. Keep speed down in fog and on shaded bridges before 11:00."
+    "text": "Grey, damp morning: mist and 3–4 °C on the A-2 at Medinaceli around 09:00–10:00 and about 1 °C at dawn near Daroca, so fog patches or light frost are possible on the way out. Dry all day with light wind; slow down in fog and on shaded bridges before 11:00."
   },
   "verdicts": {
     "bal": {
       "level": "watch",
-      "text": "Damp, grey start: 3–4 °C with mist and humidity near 100% on the A-2 at Medinaceli around 09:00–10:00, and about 1 °C at dawn around Daroca, so fog patches or a little frost are possible on the outbound drive. Dry all day, light wind; 8–11 °C on the return. Keep speed down in fog and on shaded bridges before 11:00."
+      "text": "Grey, damp morning: mist and 3–4 °C on the A-2 at Medinaceli around 09:00–10:00 and about 1 °C at dawn near Daroca, so fog patches or light frost are possible on the way out. Dry all day with light wind; slow down in fog and on shaded bridges before 11:00."
     },
     "cine": {
       "level": "watch",
-      "text": "Damp, grey start: 3–4 °C with mist and humidity near 100% on the A-2 at Medinaceli around 09:00–10:00, and about 1 °C at dawn around Daroca, so fog patches or a little frost are possible on the outbound drive. Dry all day, light wind; 8–11 °C on the return. Keep speed down in fog and on shaded bridges before 11:00."
+      "text": "Grey, damp morning: mist and 3–4 °C on the A-2 at Medinaceli around 09:00–10:00 and about 1 °C at dawn near Daroca, so fog patches or light frost are possible on the way out. Dry all day with light wind; slow down in fog and on shaded bridges before 11:00."
     },
     "fast": {
       "level": "watch",
-      "text": "Damp, grey start: 3–4 °C with mist and humidity near 100% on the A-2 at Medinaceli around 09:00–10:00, and about 1 °C at dawn around Daroca, so fog patches or a little frost are possible on the outbound drive. Dry all day, light wind; 8–11 °C on the return. Keep speed down in fog and on shaded bridges before 11:00."
+      "text": "Grey, damp morning: mist and 3–4 °C on the A-2 at Medinaceli around 09:00–10:00 and about 1 °C at dawn near Daroca, so fog patches or light frost are possible on the way out. Dry all day with light wind; slow down in fog and on shaded bridges before 11:00."
     },
     "safe": {
       "level": "watch",
-      "text": "Damp, grey start: 3–4 °C with mist and humidity near 100% on the A-2 at Medinaceli around 09:00–10:00, and about 1 °C at dawn around Daroca, so fog patches or a little frost are possible on the outbound drive. Dry all day, light wind; 8–11 °C on the return. Keep speed down in fog and on shaded bridges before 11:00."
+      "text": "Grey, damp morning: mist and 3–4 °C on the A-2 at Medinaceli around 09:00–10:00 and about 1 °C at dawn near Daroca, so fog patches or light frost are possible on the way out. Dry all day with light wind; slow down in fog and on shaded bridges before 11:00."
     }
   }
 }
