@@ -2,15 +2,15 @@
   "d": 18,
   "date": "2026-11-29",
   "mode": "bal",
-  "issued": "2026-11-28T17:55:00+01:00",
-  "summary": "On Sundays the Mezquita-Catedral is closed to tourist visits from about 11:30 to 15:00 for Mass, exactly when the plan has you in Córdoba (13:00–14:00), so change the Córdoba stop. Weather is dry and calm (7–18 °C), and it is general election day, with no driving restrictions.",
+  "issued": "2026-11-29T06:58:00+01:00",
+  "summary": "On Sundays the Mezquita-Catedral is closed to tourist visits from about 11:30 to 15:00 for Mass, exactly when the plan has you in Córdoba (13:00–14:00), so change the Córdoba stop. Weather is dry and calm under high cloud (7–19 °C) with no AEMET warnings, and it is general election day, with no driving restrictions.",
   "items": [
     {
       "cat": "event",
       "sev": "warn",
       "where": "Córdoba, Mezquita-Catedral",
       "title": "Mezquita closed to visitors at midday on Sunday",
-      "detail": "Sunday tourist visits run about 08:30–11:30 and 15:00–18:00, with Masses at midday, so a 13:00–14:00 stop will not get inside. Either swap the order (Córdoba first, arriving before 11:00, then Antequera by 14:15) or stay in Córdoba until 15:00 and leave about an hour later; otherwise see only the outside and the Patio de los Naranjos. Check the official hours tool for the day before going.",
+      "detail": "Sunday tourist visits run about 08:30–11:30 and 15:00–18:00, with Masses at midday, so a 13:00–14:00 stop will not get inside. Either swap the order (Córdoba first, arriving before 11:00, then Antequera by 14:15) or stay in Córdoba until 15:00 and leave about an hour later; otherwise see only the outside and the Patio de los Naranjos. Check the official hours tool before going.",
       "url": "https://www.turismodecordoba.org/84/gdocumental/l2_a3_c1/Horarios.pdf",
       "src": "Turismo de Córdoba"
     },
@@ -45,7 +45,7 @@
       "cat": "event",
       "sev": "info",
       "where": "Spain",
-      "title": "General election on Sunday 29 Nov",
+      "title": "General election today",
       "detail": "Polling stations are open 09:00–20:00 and there are no driving restrictions; expect a little more traffic and parking pressure around schools used as polling stations.",
       "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx",
       "src": "La Moncloa"
@@ -55,29 +55,29 @@
     {
       "place": "Málaga Airport",
       "date": "2026-11-29",
-      "tmin": 9,
-      "tmax": 18,
-      "sky": "partly cloudy",
+      "tmin": 10,
+      "tmax": 19,
+      "sky": "high cloud",
       "precip": "none",
-      "wind": "NW 11–14 km/h in the morning, light E in the afternoon"
+      "wind": "NW 10–14 km/h, gusts to 20 km/h"
     },
     {
       "place": "Villanueva del Rosario (Las Pedrizas)",
       "date": "2026-11-29",
-      "tmin": 9,
+      "tmin": 8,
       "tmax": 15,
       "sky": "high cloud",
       "precip": "none",
-      "wind": "light, gusts up to 17 km/h"
+      "wind": "light, gusts to 17 km/h"
     },
     {
       "place": "Lucena (A-45 north)",
       "date": "2026-11-29",
       "tmin": 7,
-      "tmax": 16,
-      "sky": "cloudless",
+      "tmax": 14,
+      "sky": "high cloud",
       "precip": "none",
-      "wind": "E 5 km/h"
+      "wind": "light, gusts to 16 km/h"
     }
   ]
 }

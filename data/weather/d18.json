@@ -7,30 +7,30 @@
       "id": "pedrizas",
       "level": "ok",
       "note": "",
-      "what": "high cloud, about 9–10 °C in the morning, 14–15 °C on the return, dry, gusts under 20 km/h",
+      "what": "high cloud, about 9–10 °C in the morning and 14 °C in the afternoon, dry, gusts under 20 km/h",
       "when": "10:00"
     },
     {
       "id": "a45-north",
       "level": "ok",
       "note": "",
-      "what": "cloudless, 7–16 °C, dry, E 5 km/h",
+      "what": "high cloud, 12–14 °C, dry, gusts 8–15 km/h",
       "when": "12:15"
     }
   ],
-  "issued": "2026-11-28T17:45:00+01:00",
+  "issued": "2026-11-29T06:44:33+01:00",
   "legs": [
     {
       "kind": "mw",
       "note": "",
       "precip": "none",
       "risk": "ok",
-      "sky": "partly cloudy",
+      "sky": "high cloud",
       "t": "08:00",
-      "temp": "9",
+      "temp": "11–12",
       "to": "Fuengirola",
       "vis": "good",
-      "wind": "NW 14 km/h"
+      "wind": "NW 13 km/h, gusts 17 km/h"
     },
     {
       "kind": "mw",
@@ -42,31 +42,31 @@
       "temp": "9–12",
       "to": "Antequera dolmens",
       "vis": "good",
-      "wind": "light, gusts under 10 km/h"
+      "wind": "light"
     },
     {
       "kind": "mw",
       "note": "",
       "precip": "none",
       "risk": "ok",
-      "sky": "cloudless",
+      "sky": "high cloud",
       "t": "11:35",
-      "temp": "12–16",
+      "temp": "12–14",
       "to": "Córdoba",
       "vis": "good",
-      "wind": "light E"
+      "wind": "light, gusts to 15 km/h"
     },
     {
       "kind": "mw",
       "note": "",
       "precip": "none",
       "risk": "ok",
-      "sky": "high cloud inland, partly cloudy on the coast",
+      "sky": "high cloud",
       "t": "14:00",
-      "temp": "15–18",
+      "temp": "14–18",
       "to": "Málaga Airport",
       "vis": "good",
-      "wind": "light W to E, gusts up to 17 km/h"
+      "wind": "light, gusts to 17 km/h"
     }
   ],
   "mode": "forecast",
@@ -75,63 +75,63 @@
       "name": "Málaga Airport",
       "precip": "none",
       "role": "start",
-      "sky": "partly cloudy",
-      "tmax": 18,
-      "tmin": 9,
-      "wind": "NW 11–14 km/h in the morning, light E in the afternoon"
+      "sky": "high cloud",
+      "tmax": 19,
+      "tmin": 10,
+      "wind": "NW 10–14 km/h, gusts to 20 km/h"
     },
     {
-      "name": "Villanueva del Rosario",
+      "name": "Villanueva del Rosario (Las Pedrizas)",
       "precip": "none",
       "role": "scenic",
       "sky": "high cloud",
       "tmax": 15,
-      "tmin": 9,
-      "wind": "light, gusts up to 17 km/h"
+      "tmin": 8,
+      "wind": "light, gusts to 17 km/h"
     },
     {
-      "name": "Lucena",
+      "name": "Lucena (A-45 north)",
       "precip": "none",
       "role": "scenic",
-      "sky": "cloudless",
-      "tmax": 16,
+      "sky": "high cloud",
+      "tmax": 14,
       "tmin": 7,
-      "wind": "E 5 km/h"
+      "wind": "light, gusts to 16 km/h"
     },
     {
       "name": "Málaga Airport",
       "precip": "none",
       "role": "overnight",
-      "sky": "partly cloudy",
-      "tmax": 18,
-      "tmin": 9,
-      "wind": "light S to SW in the evening"
+      "sky": "high cloud",
+      "tmax": 19,
+      "tmin": 10,
+      "wind": "light"
     }
   ],
   "route": "fast",
-  "source": "AEMET and yr.no",
-  "summary": "Dry, calm Sunday under high cloud or clear skies, 7–18 °C; AEMET has no warnings for Málaga or Córdoba provinces tomorrow. The AEMET hourly page for Lucena was stale (ends 06:00 Sunday) and was discarded; the daily table was used.",
-  "sunset": "Partly cloudy on the coast around sunset (18:04), about 14 °C.",
+  "source": "AEMET (yr.no page found was stale and discarded)",
+  "summary": "Dry, mild day under high cloud from the coast to Córdoba, 8–19 °C, light winds and no AEMET warnings. The yr.no page returned by search was dated 27 Nov and was discarded.",
+  "sunset": "High cloud over Málaga around 18:04, about 16 °C; could give some colour.",
   "verdict": {
     "level": "ok",
-    "text": "Dry and calm: high cloud and about 8–10 °C at Las Pedrizas in the morning, 14–15 °C on the return, and a clear sky on the A-45 towards Córdoba (7–16 °C). No weather issues; normal driving."
+    "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
   },
   "verdicts": {
     "bal": {
       "level": "ok",
-      "text": "Dry and calm: high cloud and about 8–10 °C at Las Pedrizas in the morning, 14–15 °C on the return, and a clear sky on the A-45 towards Córdoba (7–16 °C). No weather issues; normal driving."
+      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
     },
     "cine": {
       "level": "ok",
-      "text": "Dry and calm: high cloud and about 8–10 °C at Las Pedrizas in the morning, 14–15 °C on the return, and a clear sky on the A-45 towards Córdoba (7–16 °C). No weather issues; normal driving."
+      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
     },
     "fast": {
       "level": "ok",
-      "text": "Dry and calm: high cloud and about 8–10 °C at Las Pedrizas in the morning, 14–15 °C on the return, and a clear sky on the A-45 towards Córdoba (7–16 °C). No weather issues; normal driving."
+      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
     },
     "safe": {
       "level": "ok",
-      "text": "Dry and calm: high cloud and about 8–10 °C at Las Pedrizas in the morning, 14–15 °C on the return, and a clear sky on the A-45 towards Córdoba (7–16 °C). No weather issues; normal driving."
+      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
     }
   }
 }
