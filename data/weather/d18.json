@@ -7,18 +7,18 @@
       "id": "pedrizas",
       "level": "ok",
       "note": "",
-      "what": "high cloud, about 9–10 °C in the morning and 14 °C in the afternoon, dry, gusts under 20 km/h",
+      "what": "high cloud, dry, about 10 °C in the morning and 14 °C mid-afternoon at 800 m, gusts under 20 km/h",
       "when": "10:00"
     },
     {
       "id": "a45-north",
       "level": "ok",
       "note": "",
-      "what": "high cloud, 12–14 °C, dry, gusts 8–15 km/h",
+      "what": "high cloud, dry, 12–14 °C, gusts 8–16 km/h",
       "when": "12:15"
     }
   ],
-  "issued": "2026-11-29T06:44:33+01:00",
+  "issued": "2026-11-29T17:45:00+01:00",
   "legs": [
     {
       "kind": "mw",
@@ -27,10 +27,10 @@
       "risk": "ok",
       "sky": "high cloud",
       "t": "08:00",
-      "temp": "11–12",
+      "temp": "11–13",
       "to": "Fuengirola",
       "vis": "good",
-      "wind": "NW 13 km/h, gusts 17 km/h"
+      "wind": "light, around 10 km/h"
     },
     {
       "kind": "mw",
@@ -42,7 +42,7 @@
       "temp": "9–12",
       "to": "Antequera dolmens",
       "vis": "good",
-      "wind": "light"
+      "wind": "light, gusts under 10 km/h"
     },
     {
       "kind": "mw",
@@ -63,7 +63,7 @@
       "risk": "ok",
       "sky": "high cloud",
       "t": "14:00",
-      "temp": "14–18",
+      "temp": "14–16",
       "to": "Málaga Airport",
       "vis": "good",
       "wind": "light, gusts to 17 km/h"
@@ -78,7 +78,7 @@
       "sky": "high cloud",
       "tmax": 19,
       "tmin": 10,
-      "wind": "NW 10–14 km/h, gusts to 20 km/h"
+      "wind": "E–NW around 10 km/h"
     },
     {
       "name": "Villanueva del Rosario (Las Pedrizas)",
@@ -86,7 +86,7 @@
       "role": "scenic",
       "sky": "high cloud",
       "tmax": 15,
-      "tmin": 8,
+      "tmin": 7,
       "wind": "light, gusts to 17 km/h"
     },
     {
@@ -102,36 +102,36 @@
       "name": "Málaga Airport",
       "precip": "none",
       "role": "overnight",
-      "sky": "high cloud",
+      "sky": "high cloud, thinning in the evening",
       "tmax": 19,
       "tmin": 10,
-      "wind": "light"
+      "wind": "NW around 10 km/h"
     }
   ],
   "route": "fast",
-  "source": "AEMET (yr.no page found was stale and discarded)",
-  "summary": "Dry, mild day under high cloud from the coast to Córdoba, 8–19 °C, light winds and no AEMET warnings. The yr.no page returned by search was dated 27 Nov and was discarded.",
-  "sunset": "High cloud over Málaga around 18:04, about 16 °C; could give some colour.",
+  "source": "AEMET (no current yr.no page for these places came back from search)",
+  "summary": "Dry, mild day under high cloud from Málaga to Córdoba, about 7–19 °C with light winds and no fog shown; AEMET has no warnings for Málaga province today. Evening re-check: same picture as this morning.",
+  "sunset": "High cloud thinning to slightly cloudy over Málaga around 18:04, about 11–14 °C; some colour likely.",
   "verdict": {
     "level": "ok",
-    "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
+    "text": "Dry with light winds on the A-45 all day, including Las Pedrizas (about 10–14 °C, gusts under 20 km/h); no action needed."
   },
   "verdicts": {
     "bal": {
       "level": "ok",
-      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
+      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas (about 10–14 °C, gusts under 20 km/h); no action needed."
     },
     "cine": {
       "level": "ok",
-      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
+      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas (about 10–14 °C, gusts under 20 km/h); no action needed."
     },
     "fast": {
       "level": "ok",
-      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
+      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas (about 10–14 °C, gusts under 20 km/h); no action needed."
     },
     "safe": {
       "level": "ok",
-      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas; no action needed."
+      "text": "Dry with light winds on the A-45 all day, including Las Pedrizas (about 10–14 °C, gusts under 20 km/h); no action needed."
     }
   }
 }
