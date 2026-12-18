@@ -1,0 +1,132 @@
+{
+ "advice": null,
+ "d": 3,
+ "forDate": "2026-12-21",
+ "hot": [
+  {
+   "id": "perthus",
+   "level": "watch",
+   "note": "Wet road in the dark; no ice expected.",
+   "what": "rain ending around 07:00 (2.8 mm overnight), 7–8 °C, NW 15–25 km/h",
+   "when": "06:45"
+  },
+  {
+   "id": "a9",
+   "level": "watch",
+   "note": "Crosswinds on the open A9; slow down if gusty.",
+   "what": "cloudy then fair, 8–10 °C, NW wind about 32 km/h (gusts not given)",
+   "when": "08:35"
+  },
+  {
+   "id": "rhone",
+   "level": "watch",
+   "note": "Check the wind before crossing the Rhône viaducts.",
+   "what": "no current forecast found (yr page stale); NW wind likely",
+   "when": "11:30"
+  }
+ ],
+ "issued": "2026-12-18T06:45:00+01:00",
+ "legs": [
+  {
+   "kind": "mw",
+   "note": "Wet road before sunrise (08:14).",
+   "precip": "rain until about 07:00",
+   "risk": "watch",
+   "sky": "rain ending, cloudy, dark",
+   "t": "06:45",
+   "temp": "7–8",
+   "to": "Le Perthus border",
+   "vis": "reduced in rain and darkness",
+   "wind": "NW 15–25 km/h"
+  },
+  {
+   "kind": "mw",
+   "note": "Tramontane crosswinds on the A9.",
+   "precip": "dry",
+   "risk": "watch",
+   "sky": "cloudy, turning fair",
+   "t": "08:35",
+   "temp": "8–10",
+   "to": "Arles",
+   "vis": "good",
+   "wind": "NW about 32 km/h, gusty"
+  },
+  {
+   "kind": "mw",
+   "note": "",
+   "precip": "dry",
+   "risk": "ok",
+   "sky": "fair to clear",
+   "t": "11:30",
+   "temp": "10–13",
+   "to": "Menton",
+   "vis": "good",
+   "wind": "light near the coast"
+  }
+ ],
+ "mode": "forecast",
+ "points": [
+  {
+   "name": "Barcelona",
+   "precip": "10% chance",
+   "role": "start",
+   "sky": "cloudy intervals",
+   "tmax": 15,
+   "tmin": 10,
+   "wind": "NW 15 km/h"
+  },
+  {
+   "name": "Le Perthus",
+   "precip": "2.8 mm, ending about 07:00",
+   "role": "scenic",
+   "sky": "rain overnight, partly cloudy morning, fair afternoon",
+   "tmax": 11,
+   "tmin": 6,
+   "wind": "NW 15–25 km/h"
+  },
+  {
+   "name": "Narbonne",
+   "precip": "3.8 mm, mostly night and evening",
+   "role": "scenic",
+   "sky": "cloudy morning, fair afternoon, light rain in the evening",
+   "tmax": 10,
+   "tmin": 8,
+   "wind": "NW about 32 km/h"
+  },
+  {
+   "name": "Menton",
+   "precip": "dry",
+   "role": "overnight",
+   "sky": "partly cloudy morning, clear afternoon and evening",
+   "tmax": 13,
+   "tmin": 4,
+   "wind": "light, about 7 km/h"
+  }
+ ],
+ "route": "bal",
+ "source": "yr.no (Arles page was stale and discarded)",
+ "summary": "Night rain clears from Le Perthus early, leaving wet roads and a fresh north-west wind (tramontane) on the A9 around Narbonne in the morning. The afternoon to Menton is fair to clear. No current forecast was found for Arles.",
+ "sunset": "Menton around 16:55: clear sky and calm, about 10 °C; a good clear sunset.",
+ "verdict": {
+  "level": "watch",
+  "text": "Wet AP-7/A9 over Le Perthus 06:45–08:35 as night rain (about 3 mm) ends, 7–8 °C, no ice. On the A9 past Narbonne 08:35–11:30 expect a NW wind around 30 km/h with stronger gusts; keep two hands on the wheel. Clear, calm afternoon on the A8."
+ },
+ "verdicts": {
+  "bal": {
+   "level": "watch",
+   "text": "Wet AP-7/A9 over Le Perthus 06:45–08:35 as night rain (about 3 mm) ends, 7–8 °C, no ice. On the A9 past Narbonne 08:35–11:30 expect a NW wind around 30 km/h with stronger gusts; keep two hands on the wheel. Clear, calm afternoon on the A8."
+  },
+  "cine": {
+   "level": "watch",
+   "text": "Wet road at Le Perthus early and a fresh NW wind on the A9 around Narbonne; the Rhône crossing near Arles 08:35–11:30 could also be windy (no current forecast found). Fair afternoon to Menton."
+  },
+  "fast": {
+   "level": "watch",
+   "text": "Same route as Balanced: wet road at Le Perthus early, tramontane crosswinds on the A9 near Narbonne in the morning, then fair to Menton."
+  },
+  "safe": {
+   "level": "watch",
+   "text": "Same route as Balanced: wet road at Le Perthus early, tramontane crosswinds on the A9 near Narbonne in the morning, then fair to Menton."
+  }
+ }
+}

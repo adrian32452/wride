@@ -1,161 +1,113 @@
 {
+ "advice": null,
  "d": 2,
- "mode": "test",
- "forDate": "2026-11-02",
- "issued": "2026-11-01T05:42:55Z",
- "source": "AEMET + yr.no",
- "route": "cine",
- "summary": "Simulated Day 2 on tomorrow's real forecast (Mon 2 Nov): fog in Bilbao until about 10:00, then a cloudy coast with a chance of a shower near Zumaia and clear skies with light winds from San Sebastián to Hondarribia. yr.no for Zumaia and the Biarritz pages were stale and were discarded; AEMET was used, and Hondarribia stands in for Biarritz.",
+ "forDate": "2026-12-20",
+ "hot": [
+  {
+   "id": "ap7",
+   "level": "switch",
+   "note": "Pass L'Ametlla and the Ebro delta before about 12:30; waiting later makes it worse.",
+   "what": "dry, 10–17 °C; NW gusts 45 km/h morning, about 85 km/h from early afternoon; yellow wind warning 10:00–24:00, orange coastal warning south Tarragona from 12:00",
+   "when": "12:10"
+  },
+  {
+   "id": "garraf",
+   "level": "watch",
+   "note": "Cine route only: if gusty or wet, take the C-32 tunnels.",
+   "what": "cloudy, 10–15 °C, NW gusts up to 65 km/h",
+   "when": "14:45"
+  }
+ ],
+ "issued": "2026-12-18T06:45:00+01:00",
+ "legs": [
+  {
+   "kind": "mw",
+   "note": "Yellow wind warning for north Castellón from 10:00.",
+   "precip": "dry",
+   "risk": "watch",
+   "sky": "partly cloudy",
+   "t": "09:00",
+   "temp": "10–15",
+   "to": "Peñíscola",
+   "vis": "good",
+   "wind": "W 25 km/h, gusts to 55 km/h"
+  },
+  {
+   "kind": "mw",
+   "note": "Leave Peñíscola earlier so you are past L'Ametlla by about 12:30; slow down in crosswinds.",
+   "precip": "dry",
+   "risk": "warn",
+   "sky": "cloudy intervals",
+   "t": "12:10",
+   "temp": "12–17",
+   "to": "Barcelona",
+   "vis": "good",
+   "wind": "NW, gusts 45 rising to about 85 km/h by the Ebro delta"
+  }
+ ],
+ "mode": "forecast",
+ "points": [
+  {
+   "name": "Valencia",
+   "precip": "dry",
+   "role": "start",
+   "sky": "partly cloudy",
+   "tmax": 18,
+   "tmin": 10,
+   "wind": "W 25 km/h, gusts 55 km/h"
+  },
+  {
+   "name": "L'Ametlla de Mar (Ebro delta coast)",
+   "precip": "10–20% chance",
+   "role": "scenic",
+   "sky": "cloudy intervals, then cloudy",
+   "tmax": 17,
+   "tmin": 10,
+   "wind": "W 25 km/h gusts 45 km/h morning; NW 45 km/h gusts 85 km/h afternoon"
+  },
+  {
+   "name": "Sitges (Garraf)",
+   "precip": "dry",
+   "role": "scenic",
+   "sky": "cloudy intervals, then cloudy",
+   "tmax": 15,
+   "tmin": 10,
+   "wind": "W/NW 35 km/h, gusts 55–65 km/h"
+  },
+  {
+   "name": "Barcelona",
+   "precip": "dry",
+   "role": "overnight",
+   "sky": "partly cloudy",
+   "tmax": 16,
+   "tmin": 12,
+   "wind": "W/NW 20 km/h"
+  }
+ ],
+ "route": "bal",
+ "source": "AEMET (forecasts and warnings)",
+ "summary": "Dry, but a strong north-west wind builds down the Ebro valley: gusts 45 km/h in the morning rising to about 85 km/h on the southern Tarragona coast from early afternoon. AEMET has yellow wind warnings (80 km/h, from 10:00) for north Castellón and south Tarragona and an orange coastal warning for south Tarragona from 12:00.",
+ "sunset": "Barcelona around 17:24: partly cloudy and dry with a fresh NW breeze, about 14 °C; a clear-ish sunset is likely.",
+ "verdict": {
+  "level": "wait",
+  "text": "Balanced crosses the AP-7 by L'Ametlla de Mar and the Ebro delta 12:10–15:00, just as gusts rise towards 85 km/h on the exposed motorway. Safe takes the same road, so waiting at Peñíscola does not help (the wind strengthens into the evening): instead cut the Peñíscola stop short and be past L'Ametlla by about 12:30, as on the Fast timing."
+ },
  "verdicts": {
   "bal": {
-   "level": "watch",
-   "text": "Fog in Bilbao until about 10:00, so the 09:00 start on the N-634 coast road is in poor visibility; the cliff road itself is dry to showery with light wind. Take it slowly at first or leave around 10:00."
-  },
-  "fast": {
-   "level": "watch",
-   "text": "Fog in Bilbao until about 10:00 on the AP-8; after that cloudy, mostly dry and light winds. Dipped lights and extra distance at first."
+   "level": "wait",
+   "text": "Balanced crosses the AP-7 by L'Ametlla de Mar and the Ebro delta 12:10–15:00, just as gusts rise towards 85 km/h on the exposed motorway. Safe takes the same road, so waiting at Peñíscola does not help (the wind strengthens into the evening): instead cut the Peñíscola stop short and be past L'Ametlla by about 12:30, as on the Fast timing."
   },
   "cine": {
    "level": "watch",
-   "text": "Mostly dry; fog in Bilbao until about 10:00 means a slow, low-visibility start, then cloudy with a 50% chance of a shower on the Mutriku cliff road and clear, light winds on the Jaizkibel ridge (gusts under 20 km/h). Leave as planned with dipped lights, or start 30–60 minutes later to miss the fog."
+   "text": "Ebro delta stretch 11:10–12:45 is before the peak but under the yellow wind warning; later the Garraf cliff road (14:45–15:40) has gusts up to about 65 km/h at Sitges. If it is gusty or wet on the C-31, take the C-32 tunnels."
+  },
+  "fast": {
+   "level": "watch",
+   "text": "Fast runs the AP-7 09:00–13:05 and should clear the Ebro delta before the strongest wind (gusts about 45 km/h in the morning, yellow wind warning from 10:00). Do not dawdle; expect crosswinds near the delta."
   },
   "safe": {
-   "level": "watch",
-   "text": "Fog in Bilbao until about 10:00 on the AP-8 inland; then dry and calm to Biarritz. Take it slowly at first."
+   "level": "wait",
+   "text": "Safe is the Balanced route, so it meets the same 80–85 km/h gusts on the AP-7 near L'Ametlla de Mar after 12:30. Leave Valencia early and skip the long Peñíscola break so you are past the delta before the wind peaks."
   }
- },
- "verdict": {
-  "level": "watch",
-  "text": "Mostly dry; fog in Bilbao until about 10:00 means a slow, low-visibility start, then cloudy with a 50% chance of a shower on the Mutriku cliff road and clear, light winds on the Jaizkibel ridge (gusts under 20 km/h). Leave as planned with dipped lights, or start 30–60 minutes later to miss the fog."
- },
- "hot": [
-  {
-   "id": "n634",
-   "level": "ok",
-   "when": "10:30",
-   "what": "very cloudy, 10–15 °C, 50% chance of a shower, N 10 km/h",
-   "note": ""
-  },
-  {
-   "id": "jaizkibel",
-   "level": "ok",
-   "when": "15:35",
-   "what": "clear, 13 °C, dry, gusts 16–18 km/h",
-   "note": ""
-  }
- ],
- "points": [
-  {
-   "name": "Bilbao",
-   "role": "start",
-   "tmin": 8,
-   "tmax": 15,
-   "sky": "fog 04:00–09:00, then fair",
-   "precip": "0 mm",
-   "wind": "light, N 7–11 km/h later"
-  },
-  {
-   "name": "Zumaia",
-   "role": "scenic",
-   "tmin": 10,
-   "tmax": 15,
-   "sky": "very cloudy",
-   "precip": "50% chance of rain",
-   "wind": "N 10 km/h"
-  },
-  {
-   "name": "Hondarribia",
-   "role": "scenic",
-   "tmin": 8,
-   "tmax": 13,
-   "sky": "fog early, clear from 11:00",
-   "precip": "0 mm",
-   "wind": "N 6–10 km/h, gusts to 20 km/h"
-  },
-  {
-   "name": "Biarritz",
-   "role": "overnight",
-   "tmin": null,
-   "tmax": null,
-   "sky": "no fresh forecast (pages stale); see Hondarribia",
-   "precip": "",
-   "wind": ""
-  }
- ],
- "legs": [
-  {
-   "t": "09:00",
-   "to": "Lekeitio",
-   "kind": "main",
-   "sky": "fog, lifting around 10:00",
-   "temp": "11–13",
-   "precip": "dry",
-   "wind": "light",
-   "vis": "fog patches until about 10:00",
-   "risk": "watch",
-   "note": "Dipped lights and extra distance; or leave 30–60 min later."
-  },
-  {
-   "t": "10:30",
-   "to": "Zumaia",
-   "kind": "scenic",
-   "sky": "very cloudy",
-   "temp": "10–15",
-   "precip": "50% chance of a shower",
-   "wind": "N 10 km/h",
-   "vis": "good",
-   "risk": "ok",
-   "note": ""
-  },
-  {
-   "t": "12:05",
-   "to": "Getaria",
-   "kind": "main",
-   "sky": "very cloudy",
-   "temp": "13–15",
-   "precip": "possible shower",
-   "wind": "N 10 km/h",
-   "vis": "good",
-   "risk": "ok",
-   "note": ""
-  },
-  {
-   "t": "13:55",
-   "to": "San Sebastián (Illunbe P+R)",
-   "kind": "main",
-   "sky": "clear",
-   "temp": "12–13",
-   "precip": "dry",
-   "wind": "N 9 km/h, gusts 20 km/h",
-   "vis": "good",
-   "risk": "ok",
-   "note": ""
-  },
-  {
-   "t": "15:35",
-   "to": "Hondarribia",
-   "kind": "scenic",
-   "sky": "clear",
-   "temp": "13",
-   "precip": "dry",
-   "wind": "N 8–9 km/h, gusts 16–18 km/h",
-   "vis": "good",
-   "risk": "ok",
-   "note": ""
-  },
-  {
-   "t": "17:00",
-   "to": "Biarritz",
-   "kind": "mw",
-   "sky": "clear",
-   "temp": "11–13",
-   "precip": "dry",
-   "wind": "N 6 km/h",
-   "vis": "good",
-   "risk": "ok",
-   "note": ""
-  }
- ],
- "sunset": "Clear on the Basque coast around sunset (Hondarribia data): good light at the Jaizkibel viewpoints.",
- "advice": null
+ }
 }

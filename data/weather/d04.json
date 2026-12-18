@@ -1,0 +1,121 @@
+{
+ "advice": null,
+ "d": 4,
+ "forDate": "2026-12-22",
+ "hot": [
+  {
+   "id": "gcorniche",
+   "level": "ok",
+   "note": "If low cloud or drizzle arrives early, use the Basse Corniche.",
+   "what": "partly cloudy, about 7–10 °C at La Turbie height, light wind; rain from the evening",
+   "when": "15:40"
+  }
+ ],
+ "issued": "2026-12-18T06:45:00+01:00",
+ "legs": [
+  {
+   "kind": "scenic",
+   "note": "",
+   "precip": "dry",
+   "risk": "ok",
+   "sky": "cloudy",
+   "t": "09:30",
+   "temp": "5–9",
+   "to": "Villefranche-sur-Mer",
+   "vis": "good",
+   "wind": "light"
+  },
+  {
+   "kind": "scenic",
+   "note": "",
+   "precip": "dry",
+   "risk": "ok",
+   "sky": "cloudy",
+   "t": "11:25",
+   "temp": "9–11",
+   "to": "Èze",
+   "vis": "good",
+   "wind": "light"
+  },
+  {
+   "kind": "scenic",
+   "note": "",
+   "precip": "dry",
+   "risk": "ok",
+   "sky": "partly cloudy",
+   "t": "13:15",
+   "temp": "11–12",
+   "to": "Monaco",
+   "vis": "good",
+   "wind": "light"
+  },
+  {
+   "kind": "scenic",
+   "note": "Use the Basse Corniche if cloud sits on the Grande Corniche.",
+   "precip": "dry; rain from the evening",
+   "risk": "ok",
+   "sky": "partly cloudy",
+   "t": "15:40",
+   "temp": "8–11",
+   "to": "Menton",
+   "vis": "good, low cloud possible on the heights",
+   "wind": "light"
+  }
+ ],
+ "mode": "forecast",
+ "points": [
+  {
+   "name": "Menton",
+   "precip": "2.8 mm, evening",
+   "role": "start",
+   "sky": "cloudy morning, partly cloudy afternoon, light rain in the evening",
+   "tmax": 12,
+   "tmin": 5,
+   "wind": "light, about 14 km/h"
+  },
+  {
+   "name": "Èze / Grande Corniche (from Menton)",
+   "precip": "dry until evening",
+   "role": "scenic",
+   "sky": "cloudy, then partly cloudy",
+   "tmax": 12,
+   "tmin": 5,
+   "wind": "light"
+  },
+  {
+   "name": "Menton",
+   "precip": "2.8 mm, evening",
+   "role": "overnight",
+   "sky": "partly cloudy, light rain in the evening",
+   "tmax": 12,
+   "tmin": 5,
+   "wind": "light"
+  }
+ ],
+ "route": "bal",
+ "source": "yr.no (Menton; La Turbie page was stale, judged from Menton)",
+ "summary": "Cloudy morning on the Riviera, partly cloudy afternoon, light rain arriving in the evening; mild (5–12 °C) with light winds. The corniches should be dry for the day's drives.",
+ "sunset": "Menton around 16:56: partly cloudy, clouding over ahead of evening rain; a muted sunset.",
+ "verdict": {
+  "level": "ok",
+  "text": "Cloudy then partly cloudy, 5–12 °C, light wind; rain only expected in the evening, after the Grande Corniche run (15:40–16:25). If low cloud or drizzle comes early, return along the Basse Corniche."
+ },
+ "verdicts": {
+  "bal": {
+   "level": "ok",
+   "text": "Cloudy then partly cloudy, 5–12 °C, light wind; rain only expected in the evening, after the Grande Corniche run (15:40–16:25). If low cloud or drizzle comes early, return along the Basse Corniche."
+  },
+  "cine": {
+   "level": "ok",
+   "text": "Same as Balanced: dry corniches, cloudy then partly cloudy, light rain only in the evening."
+  },
+  "fast": {
+   "level": "ok",
+   "text": "Same as Balanced: dry corniches, cloudy then partly cloudy, light rain only in the evening."
+  },
+  "safe": {
+   "level": "ok",
+   "text": "Basse Corniche by the sea, dry until the evening rain; nothing to worry about."
+  }
+ }
+}

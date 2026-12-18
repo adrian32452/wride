@@ -1,120 +1,141 @@
 {
+ "advice": null,
  "d": 1,
- "mode": "test",
- "forDate": "2026-11-02",
- "issued": "2026-11-01T05:42:55Z",
- "source": "AEMET + yr.no",
+ "forDate": "2026-12-19",
+ "hot": [
+  {
+   "id": "despeñaperros",
+   "level": "watch",
+   "note": "Wet autovía through the gorge: keep distance. If fog is thick at Córdoba, leave a little later.",
+   "what": "rain, 6–8 °C, gusts up to 45 km/h; fog/mist possible early",
+   "when": "08:30"
+  },
+  {
+   "id": "mancha",
+   "level": "watch",
+   "note": "Crosswinds on the open plateau; slow down, both hands on the wheel.",
+   "what": "light rain, 4–13 °C at 1000 m, W wind 30–42 km/h, gusts 50–62 km/h; yellow wind warning from 12:00",
+   "when": "10:05"
+  },
+  {
+   "id": "jucar",
+   "level": "watch",
+   "note": "Cine route only. No ice expected; descend slowly on the wet gorge road.",
+   "what": "showers, 5–14 °C, SW wind 35 km/h, gusts 60 km/h; yellow wind warning",
+   "when": "10:05"
+  }
+ ],
+ "issued": "2026-12-18T06:45:00+01:00",
+ "legs": [
+  {
+   "kind": "mw",
+   "note": "Wet road; headlights on.",
+   "precip": "light rain",
+   "risk": "watch",
+   "sky": "mist, then overcast with rain",
+   "t": "08:30",
+   "temp": "6–11",
+   "to": "Despeñaperros",
+   "vis": "reduced in mist and spray early",
+   "wind": "SW 25 km/h, gusts to 45 km/h"
+  },
+  {
+   "kind": "mw",
+   "note": "Yellow wind warning on the plateau from 12:00; crosswinds.",
+   "precip": "light rain on and off",
+   "risk": "watch",
+   "sky": "overcast with light rain",
+   "t": "10:05",
+   "temp": "5–13",
+   "to": "Requena",
+   "vis": "fair, spray",
+   "wind": "W 30–42 km/h, gusts 50–62 km/h"
+  },
+  {
+   "kind": "main",
+   "note": "",
+   "precip": "dry",
+   "risk": "ok",
+   "sky": "cloudy, high cloud",
+   "t": "15:00",
+   "temp": "18–20",
+   "to": "Valencia",
+   "vis": "good",
+   "wind": "W 20–25 km/h, gusts to 42 km/h"
+  }
+ ],
+ "mode": "forecast",
+ "points": [
+  {
+   "name": "Córdoba",
+   "precip": "about 1.3 mm in the morning",
+   "role": "start",
+   "sky": "fog/mist early, then overcast with light rain 09–11",
+   "tmax": 14,
+   "tmin": 11,
+   "wind": "W 5–14 km/h, gusts to 26 km/h"
+  },
+  {
+   "name": "Despeñaperros (Santa Elena)",
+   "precip": "rain likely (100%)",
+   "role": "scenic",
+   "sky": "overcast with rain, thunder possible later",
+   "tmax": 12,
+   "tmin": 6,
+   "wind": "SW 25 km/h, gusts 45 km/h morning, 60 km/h afternoon"
+  },
+  {
+   "name": "La Mancha plateau (Motilla del Palancar)",
+   "precip": "0.1–0.7 mm per hour",
+   "role": "scenic",
+   "sky": "overcast with light rain",
+   "tmax": 14,
+   "tmin": 5,
+   "wind": "W/SW 30–42 km/h, gusts 50–62 km/h"
+  },
+  {
+   "name": "Alcalá del Júcar",
+   "precip": "showers likely (85–100%)",
+   "role": "scenic",
+   "sky": "overcast with showers, thunder possible in the afternoon",
+   "tmax": 14,
+   "tmin": 5,
+   "wind": "SW 35 km/h, gusts 60 km/h"
+  },
+  {
+   "name": "Valencia",
+   "precip": "dry in the afternoon; 50% chance of light rain later",
+   "role": "overnight",
+   "sky": "cloudy to high cloud, light rain possible in the evening",
+   "tmax": 21,
+   "tmin": 12,
+   "wind": "W 19–25 km/h, gusts to 42 km/h"
+  }
+ ],
  "route": "bal",
- "summary": "Simulated Day 1 on tomorrow's real forecast (Mon 2 Nov): dry all the way, mostly sunny, 8–19 °C; the only issue is a NE wind with gusts to about 50 km/h on the Burgos plateau. yr.no pages for Madrid and Burgos were stale (showed other dates) and were replaced by AEMET; no AEMET warnings found for Madrid, Burgos or Bizkaia.",
+ "source": "AEMET (yr.no page for Valencia was stale and discarded)",
+ "summary": "A wet, breezy front crosses Andalucía and La Mancha: rain at Despeñaperros in the morning, light rain and west winds gusting 50–62 km/h on the La Mancha plateau, with a yellow wind warning there from midday. No snow or ice: it stays 4–14 °C and the snow level is 1300–1700 m.",
+ "sunset": "Valencia around 17:40: high cloud and partly cloudy, about 18 °C; a soft, muted sunset rather than a clear one.",
+ "verdict": {
+  "level": "watch",
+  "text": "Rain over Despeñaperros 08:30–10:05 (6–8 °C, gusts to 45 km/h), then light rain and gusts 50–62 km/h on the A-43/A-3 across La Mancha 10:05–14:15 under a yellow wind warning. Keep speed down on the open plateau, mind crosswinds on the W123."
+ },
  "verdicts": {
   "bal": {
    "level": "watch",
-   "text": "Dry and mild, 10–15 °C on Somosierra with light winds; the only point to watch is a NE wind on the Burgos plateau with gusts up to about 50 km/h around midday. Drive as planned and keep both hands on the wheel on the open A-1 stretch."
-  },
-  "fast": {
-   "level": "watch",
-   "text": "Same route as Balanced: dry and mild, gusts to about 50 km/h on the Burgos plateau. Drive as planned with care on the open stretch."
+   "text": "Rain over Despeñaperros 08:30–10:05 (6–8 °C, gusts to 45 km/h), then light rain and gusts 50–62 km/h on the A-43/A-3 across La Mancha 10:05–14:15 under a yellow wind warning. Keep speed down on the open plateau, mind crosswinds on the W123."
   },
   "cine": {
    "level": "watch",
-   "text": "Same route as Balanced: dry and mild, gusts to about 50 km/h on the Burgos plateau. Drive as planned with care on the open stretch."
+   "text": "Rain at Despeñaperros, then gusts around 60 km/h and showers on the plateau and at Alcalá del Júcar (yellow wind warning, La Mancha albaceteña). No ice expected on the gorge road (5–14 °C); take it slowly if wet."
+  },
+  "fast": {
+   "level": "watch",
+   "text": "Same as Balanced: rain at Despeñaperros, then gusts 50–62 km/h and light rain on the La Mancha plateau until about 15:00 (yellow wind warning). Drive steady, extra care with crosswinds."
   },
   "safe": {
    "level": "watch",
-   "text": "Same route as Balanced: dry and mild, gusts to about 50 km/h on the Burgos plateau. Drive as planned with care on the open stretch."
+   "text": "Leaving at 10:00 misses the early fog at Córdoba but not the rain or the plateau wind: expect gusts near 60 km/h on the A-43/A-3 until about 16:30 under the yellow wind warning."
   }
- },
- "hot": [
-  {
-   "id": "somosierra",
-   "level": "ok",
-   "when": "12:15",
-   "what": "high cloud, 10–15 °C, dry, gusts up to 21 km/h",
-   "note": ""
-  },
-  {
-   "id": "a1-plateau",
-   "level": "watch",
-   "when": "13:15",
-   "what": "cloudy, 3–13 °C, dry, NE 25 km/h, gusts to 50 km/h",
-   "note": "Expect side gusts on the open plateau; ease off on bridges and cuttings."
-  },
-  {
-   "id": "a6-detour",
-   "level": "ok",
-   "when": "12:00",
-   "what": "dry, 7–8 °C overnight, gusts under 30 km/h (no AEMET hours for midday)",
-   "note": "Not needed: Somosierra is open."
-  }
- ],
- "points": [
-  {
-   "name": "Madrid",
-   "role": "start",
-   "tmin": 8,
-   "tmax": 19,
-   "sky": "partly cloudy",
-   "precip": "0 mm (0%)",
-   "wind": "light"
-  },
-  {
-   "name": "Somosierra",
-   "role": "scenic",
-   "tmin": 4,
-   "tmax": 15,
-   "sky": "high cloud, clear spells",
-   "precip": "0 mm",
-   "wind": "up to 12 km/h, gusts 21 km/h"
-  },
-  {
-   "name": "Burgos",
-   "role": "scenic",
-   "tmin": 3,
-   "tmax": 13,
-   "sky": "cloudy",
-   "precip": "0 mm (0%)",
-   "wind": "NE 25 km/h, gusts 50 km/h"
-  },
-  {
-   "name": "Bilbao",
-   "role": "overnight",
-   "tmin": 8,
-   "tmax": 15,
-   "sky": "fog until 09:00, then fair, clear in the afternoon",
-   "precip": "0 mm",
-   "wind": "N 7–11 km/h"
-  }
- ],
- "legs": [
-  {
-   "t": "11:30",
-   "to": "Burgos",
-   "kind": "mw",
-   "sky": "high cloud and sunny spells, cloudier near Burgos",
-   "temp": "12–15",
-   "precip": "dry",
-   "wind": "light on Somosierra; NE 25 km/h, gusts to 50 km/h on the plateau",
-   "vis": "good",
-   "risk": "watch",
-   "note": "Side gusts on the open A-1 past Aranda."
-  },
-  {
-   "t": "16:20",
-   "to": "Bilbao",
-   "kind": "mw",
-   "sky": "cloudy at Burgos, clearing to clear sky at Bilbao",
-   "temp": "11–15",
-   "precip": "dry",
-   "wind": "NE breezy leaving Burgos, then N 11 km/h",
-   "vis": "good",
-   "risk": "ok",
-   "note": ""
-  }
- ],
- "sunset": "Bilbao clear around sunset, about 13 °C: a clean, colourful sunset is likely.",
- "advice": null,
- "verdict": {
-  "level": "watch",
-  "text": "Dry and mild, 10–15 °C on Somosierra with light winds; the only point to watch is a NE wind on the Burgos plateau with gusts up to about 50 km/h around midday. Drive as planned and keep both hands on the wheel on the open A-1 stretch."
  }
 }
