@@ -1,29 +1,29 @@
 {
  "d": 1,
  "date": "2026-12-19",
- "issued": "2026-12-18T06:58:00+01:00",
+ "issued": "2026-12-18T17:50:00+01:00",
  "items": [
   {
    "cat": "weather",
-   "detail": "AEMET has yellow wind warnings for west/southwest gusts of 70 km/h from 12:00 to 20:00. The Balanced plan crosses the plateau 10:05–14:15, so only the last part is in the window. Keep the 08:30 start, hold 90 km/h and take care when overtaking lorries. The Safe plan's later start (10:00) puts the whole plateau inside the warning, so it does not help today.",
+   "detail": "AEMET has yellow wind warnings in Castilla-La Mancha and inland Valencia (gusts up to 80 km/h in the interior of Valencia province). The Balanced plan crosses the plateau 10:05–14:15, so leave at 08:30 to do most of it before the strongest wind. Hold 90 km/h and take care passing lorries. A later start (Safe) puts the whole plateau inside the warning.",
    "sev": "watch",
-   "src": "AEMET Meteoalerta",
-   "title": "Yellow wind warning 12:00–20:00, gusts up to 70 km/h",
-   "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261217103326_AFAZ681603VIRM1919.xml",
-   "where": "A-43 / A-3, La Mancha (Ciudad Real, Cuenca, Albacete) and inland Valencia"
+   "src": "AEMET via Valencia News",
+   "title": "Yellow wind warnings, gusts 60–80 km/h from midday",
+   "url": "https://valencianews.es/tendencias/el-viento-y-el-temporal-maritimo-activan-avisos-amarillos-en-la-comunitat-valenciana-durante-el-fin-de-semana/",
+   "where": "A-43 / A-3, La Mancha (Ciudad Real, Cuenca, Albacete) and inland Valencia (Requena)"
   },
   {
    "cat": "weather",
-   "detail": "AEMET forecasts showers in the morning and thunderstorms in the afternoon, 6–12 °C, with a snow level around 1,700 m, well above the pass at 750 m. Mist is possible early on: use dipped headlights and leave extra distance in the rain.",
+   "detail": "Rain and possible mist 08:30–10:05, 6–12 °C; the snow level stays far above the 750 m pass. Use dipped headlights and leave extra distance.",
    "sev": "info",
    "src": "AEMET",
-   "title": "Rain showers, no ice or snow",
+   "title": "Rain and early mist, no ice or snow",
    "url": "https://www.aemet.es/en/eltiempo/prediccion/municipios/santa-elena-id23076",
    "where": "A-4 Despeñaperros (Santa Elena)"
   },
   {
    "cat": "road",
-   "detail": "There are reports of a rough, potholed surface between Santa Elena/La Carolina and Alcolea after heavy rain, with many tyre blowouts. Check tyre pressures before you leave and keep to the right lane where the surface is better. Puddles may hide holes.",
+   "detail": "The right lane between Santa Elena/La Carolina and Alcolea has a rough, potholed surface that has caused tyre blowouts. Check tyre pressures before leaving and watch for puddles hiding holes.",
    "sev": "watch",
    "src": "motor.es",
    "title": "Potholes on the A-4 through Sierra Morena",
@@ -32,7 +32,7 @@
   },
   {
    "cat": "restriction",
-   "detail": "The historic-centre ZBE operates 24 hours a day, and cars with no DGT label are not allowed in. Since 26 November, fines of €200 are issued without a prior warning. Leave Córdoba by the ring roads to the A-4 without crossing the centre.",
+   "detail": "The historic-centre ZBE runs 24 hours and cars with no DGT label are fined €200. Leave by the ring roads to the A-4 without crossing the centre.",
    "sev": "watch",
    "src": "RACE",
    "title": "Córdoba low-emission zone: no entry without a label",
@@ -41,7 +41,7 @@
   },
   {
    "cat": "restriction",
-   "detail": "Throughout 2026, cars with no label registered outside Valencia province are fined €200 inside the ZBE, which covers the city between the ring roads. The seafront (Cabanyal, Malvarrosa, Natzaret) is outside it. Stay on the A-3, V-30 and port road to the seafront, and do not drive into the centre (use the bus, metro or a bike).",
+   "detail": "Inside the ring roads, cars with no label registered outside Valencia province are fined €200. The seafront (Cabanyal, Malvarrosa) is outside: stay on the A-3, V-30 and port road and do not drive into the centre.",
    "sev": "watch",
    "src": "Ajuntament de València",
    "title": "València ZBE fines cars with no label from outside the province",
@@ -50,52 +50,61 @@
   },
   {
    "cat": "traffic",
-   "detail": "The DGT Christmas operation runs from 18 December, so expect busier motorways on this first weekend. There is also a Guardia Civil alcohol and drugs checking campaign until Sunday 20 December.",
+   "detail": "The Christmas operation started on 18 December, so expect busier motorways this weekend, plus Guardia Civil alcohol and drug checks until Sunday.",
    "sev": "info",
    "src": "Artículo14 / DGT",
-   "title": "Start of the DGT Christmas traffic operation",
+   "title": "DGT Christmas traffic operation under way",
    "url": "https://www.articulo14.es/sociedad/los-mejores-y-peores-dias-para-viajar-en-coche-esta-navidad-segun-la-dgt-20261211.html",
    "where": "A-4, A-3"
   }
  ],
  "mode": "bal",
- "summary": "Storm Diane brings showers to Andalusia and a yellow wind warning (gusts up to 70 km/h) on the La Mancha plateau from 12:00 to 20:00. Leave Córdoba on time at 08:30 so most of the A-43/A-3 is done before noon; snow level is around 1,700 m, so no ice or snow on the route.",
+ "summary": "Storm Diane brings rain at Despeñaperros in the morning and strong west winds on the La Mancha plateau and inland Valencia, with gusts of 60–80 km/h under yellow warnings from midday. There is no snow or ice risk and no closure on the route: leave Córdoba on time at 08:30 and keep speed down in crosswinds.",
  "weather": [
   {
    "date": "2026-12-19",
    "place": "Córdoba",
-   "precip": "3–5 mm rain",
-   "sky": "cloudy, light rain in the morning",
-   "tmax": 19,
-   "tmin": 9,
-   "wind": "gusts 35–60 km/h SW"
+   "precip": "about 1.3 mm rain",
+   "sky": "early mist, then light rain",
+   "tmax": 14,
+   "tmin": 11,
+   "wind": "gusts to 26 km/h"
   },
   {
    "date": "2026-12-19",
    "place": "Despeñaperros (Santa Elena)",
-   "precip": "rain (100% chance), snow level 1700 m",
-   "sky": "showers, thunderstorms in the afternoon",
+   "precip": "rain likely",
+   "sky": "rain, thunder possible later",
    "tmax": 12,
    "tmin": 6,
    "wind": "gusts 45 km/h am, 60 km/h pm"
   },
   {
    "date": "2026-12-19",
-   "place": "Motilla del Palancar (La Mancha)",
-   "precip": "about 1.5 mm rain (08–16 h)",
+   "place": "La Mancha plateau (Motilla del Palancar)",
+   "precip": "light rain on and off",
    "sky": "overcast, light rain",
    "tmax": 14,
    "tmin": 5,
-   "wind": "gusts 50–62 km/h W/SW"
+   "wind": "gusts 50–62 km/h"
+  },
+  {
+   "date": "2026-12-19",
+   "place": "Alcalá del Júcar",
+   "precip": "showers likely",
+   "sky": "showers",
+   "tmax": 14,
+   "tmin": 5,
+   "wind": "gusts 60 km/h"
   },
   {
    "date": "2026-12-19",
    "place": "Valencia",
-   "precip": "0 mm",
-   "sky": "partly cloudy",
-   "tmax": 19,
+   "precip": "dry; light rain possible late evening",
+   "sky": "cloudy, high cloud",
+   "tmax": 21,
    "tmin": 12,
-   "wind": "about 20 km/h"
+   "wind": "gusts to 42 km/h"
   }
  ]
 }

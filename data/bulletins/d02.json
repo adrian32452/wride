@@ -1,0 +1,92 @@
+{
+ "d": 2,
+ "date": "2026-12-20",
+ "issued": "2026-12-18T17:50:00+01:00",
+ "items": [
+  {
+   "cat": "weather",
+   "detail": "The Balanced plan crosses this stretch 12:10–15:00, as the wind peaks; waiting does not help because it strengthens into the evening. Take the Fast timing (straight through, short break) or keep the Peñíscola stop to a coffee, so you clear L'Ametlla by about 12:30. Hold 80–90 km/h, both hands on the wheel, and give lorries and caravans room.",
+   "sev": "warn",
+   "src": "AEMET via 7 Televalencia",
+   "title": "Gusts up to 85–100 km/h on the AP-7 from midday: be past the delta by 12:30",
+   "url": "https://7televalencia.com/borrasca-diane-alerta-comunitat-valenciana/",
+   "where": "AP-7, Vinaròs – Ebro delta – L'Ametlla de Mar"
+  },
+  {
+   "cat": "weather",
+   "detail": "AEMET puts the interior and coast of north Castellón under an orange warning on Sunday. Park the car away from trees and signs at Peñíscola and expect sudden crosswinds on viaducts.",
+   "sev": "watch",
+   "src": "AEMET via 7 Televalencia",
+   "title": "Orange wind warning, gusts up to 100 km/h",
+   "url": "https://7televalencia.com/borrasca-diane-alerta-comunitat-valenciana/",
+   "where": "North Castellón (Peñíscola, Vinaròs), AP-7"
+  },
+  {
+   "cat": "traffic",
+   "detail": "This stretch has reduced speed limits and no overtaking for lorries, so traffic bunches up behind trucks. In strong mistral Trànsit sometimes bans articulated lorries between Cambrils and L'Ampolla; that can make the motorway quieter but signals high wind.",
+   "sev": "info",
+   "src": "auto motor und sport",
+   "title": "Lower speed limits and lorry overtaking ban",
+   "url": "https://www.auto-motor-und-sport.de/verkehr/mittelmeer-autobahn-in-spanien-hier-bestimmen-lkw-das-tempolimit-fuer-alle/",
+   "where": "AP-7, L'Ametlla de Mar – Amposta"
+  },
+  {
+   "cat": "weather",
+   "detail": "High seas on the Tarragona coast. Does not close the AP-7; stay off seafront promenades and harbour walls if you stop.",
+   "sev": "info",
+   "src": "AEMET via tiempo.com",
+   "title": "Orange coastal warning (sea) on Sunday",
+   "url": "https://www.tiempo.com/noticias/prediccion/aemet-amplia-avisos-para-manana-y-el-domingo-por-la-borrasca-diane-rojos-en-3-comunidades-y-naranjas-en-cuatro.html",
+   "where": "Tarragona coast"
+  },
+  {
+   "cat": "restriction",
+   "detail": "No restriction on Sunday, so you can drive to the hotel freely. On Monday the zone applies 07:00–20:00 to cars with no label: be out of the Rondas (on the B-20/B-10 or beyond) before 07:00, or face a fine.",
+   "sev": "watch",
+   "src": "RACE",
+   "title": "ZBE off on Sunday, on again Monday from 07:00",
+   "url": "https://www.race.es/zonas-de-bajas-emisiones/mapa-zbe-barcelona",
+   "where": "Barcelona ZBE Rondas"
+  }
+ ],
+ "mode": "bal",
+ "summary": "Dry but very windy: AEMET has an orange wind warning (gusts up to 100 km/h) for north Castellón and strong north-west gusts of about 85 km/h on the AP-7 by L'Ametlla de Mar and the Ebro delta from early afternoon. Leave Valencia at 09:00, cut the Peñíscola stop short and be past L'Ametlla by about 12:30 (the Fast timing).",
+ "weather": [
+  {
+   "date": "2026-12-20",
+   "place": "Valencia",
+   "precip": "dry",
+   "sky": "partly cloudy",
+   "tmax": 18,
+   "tmin": 10,
+   "wind": "gusts 55 km/h"
+  },
+  {
+   "date": "2026-12-20",
+   "place": "L'Ametlla de Mar (Ebro delta coast)",
+   "precip": "10–20% chance",
+   "sky": "cloudy intervals, then cloudy",
+   "tmax": 17,
+   "tmin": 10,
+   "wind": "gusts 45 km/h am, about 85 km/h pm"
+  },
+  {
+   "date": "2026-12-20",
+   "place": "Sitges (Garraf)",
+   "precip": "dry",
+   "sky": "cloudy intervals",
+   "tmax": 15,
+   "tmin": 10,
+   "wind": "gusts 55–65 km/h"
+  },
+  {
+   "date": "2026-12-20",
+   "place": "Barcelona",
+   "precip": "dry",
+   "sky": "partly cloudy",
+   "tmax": 16,
+   "tmin": 12,
+   "wind": "NW 20 km/h"
+  }
+ ]
+}

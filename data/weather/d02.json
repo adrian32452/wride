@@ -6,43 +6,43 @@
   {
    "id": "ap7",
    "level": "switch",
-   "note": "Pass L'Ametlla and the Ebro delta before about 12:30; waiting later makes it worse.",
-   "what": "dry, 10–17 °C; NW gusts 45 km/h morning, about 85 km/h from early afternoon; yellow wind warning 10:00–24:00, orange coastal warning south Tarragona from 12:00",
+   "note": "Be past L'Ametlla de Mar before 11:00–12:00. Waiting makes it worse.",
+   "what": "dry, 10–17 °C; W gusts 45 km/h in the morning, NW 45 km/h with gusts 85 km/h after 12:00; orange wind warning 12:00–24:00 (gusts up to 100 km/h)",
    "when": "12:10"
   },
   {
    "id": "garraf",
    "level": "watch",
-   "note": "Cine route only: if gusty or wet, take the C-32 tunnels.",
-   "what": "cloudy, 10–15 °C, NW gusts up to 65 km/h",
+   "note": "Cine route only. If it is gusty on the cliff road, take the C-32 tunnels.",
+   "what": "cloudy, 10–15 °C, NW 35 km/h, gusts up to 65 km/h, dry",
    "when": "14:45"
   }
  ],
- "issued": "2026-12-18T06:45:00+01:00",
+ "issued": "2026-12-18T17:45:00+01:00",
  "legs": [
   {
    "kind": "mw",
-   "note": "Yellow wind warning for north Castellón from 10:00.",
+   "note": "Yellow wind warnings in Castellón from the morning. Keep the stop short.",
    "precip": "dry",
    "risk": "watch",
    "sky": "partly cloudy",
    "t": "09:00",
-   "temp": "10–15",
+   "temp": "11–15",
    "to": "Peñíscola",
    "vis": "good",
-   "wind": "W 25 km/h, gusts to 55 km/h"
+   "wind": "W 25–32 km/h"
   },
   {
    "kind": "mw",
-   "note": "Leave Peñíscola earlier so you are past L'Ametlla by about 12:30; slow down in crosswinds.",
+   "note": "Do not start this leg at 12:10. Be past L'Ametlla de Mar before 11:00–12:00.",
    "precip": "dry",
    "risk": "warn",
-   "sky": "cloudy intervals",
+   "sky": "cloudy",
    "t": "12:10",
    "temp": "12–17",
    "to": "Barcelona",
    "vis": "good",
-   "wind": "NW, gusts 45 rising to about 85 km/h by the Ebro delta"
+   "wind": "NW, gusts 85 km/h near the Ebro delta (warning up to 100 km/h)"
   }
  ],
  "mode": "forecast",
@@ -52,9 +52,9 @@
    "precip": "dry",
    "role": "start",
    "sky": "partly cloudy",
-   "tmax": 18,
-   "tmin": 10,
-   "wind": "W 25 km/h, gusts 55 km/h"
+   "tmax": 17,
+   "tmin": 11,
+   "wind": "W 25–32 km/h"
   },
   {
    "name": "L'Ametlla de Mar (Ebro delta coast)",
@@ -63,7 +63,7 @@
    "sky": "cloudy intervals, then cloudy",
    "tmax": 17,
    "tmin": 10,
-   "wind": "W 25 km/h gusts 45 km/h morning; NW 45 km/h gusts 85 km/h afternoon"
+   "wind": "W 25 km/h, gusts 45 km/h in the morning; NW 45 km/h, gusts 85 km/h after midday"
   },
   {
    "name": "Sitges (Garraf)",
@@ -75,39 +75,39 @@
    "wind": "W/NW 35 km/h, gusts 55–65 km/h"
   },
   {
-   "name": "Barcelona",
+   "name": "Barcelona (from the Sitges forecast)",
    "precip": "dry",
    "role": "overnight",
-   "sky": "partly cloudy",
-   "tmax": 16,
-   "tmin": 12,
-   "wind": "W/NW 20 km/h"
+   "sky": "cloudy",
+   "tmax": 15,
+   "tmin": 10,
+   "wind": "NW 35 km/h, gusts up to 65 km/h"
   }
  ],
  "route": "bal",
- "source": "AEMET (forecasts and warnings)",
- "summary": "Dry, but a strong north-west wind builds down the Ebro valley: gusts 45 km/h in the morning rising to about 85 km/h on the southern Tarragona coast from early afternoon. AEMET has yellow wind warnings (80 km/h, from 10:00) for north Castellón and south Tarragona and an orange coastal warning for south Tarragona from 12:00.",
- "sunset": "Barcelona around 17:24: partly cloudy and dry with a fresh NW breeze, about 14 °C; a clear-ish sunset is likely.",
+ "source": "AEMET forecasts and warnings (yr.no for Valencia)",
+ "summary": "Dry, but a strong north-west wind (mestral) blows out of the Ebro valley from midday. AEMET has a yellow wind warning (gusts 80 km/h) on the south Tarragona coast 08:00–12:00, then orange (gusts 100 km/h) 12:00–24:00, plus orange in inland north Castellón. Be past the Ebro delta by late morning.",
+ "sunset": "Barcelona around 17:24: cloudy and breezy, about 13 °C, so a dull sunset.",
  "verdict": {
   "level": "wait",
-  "text": "Balanced crosses the AP-7 by L'Ametlla de Mar and the Ebro delta 12:10–15:00, just as gusts rise towards 85 km/h on the exposed motorway. Safe takes the same road, so waiting at Peñíscola does not help (the wind strengthens into the evening): instead cut the Peñíscola stop short and be past L'Ametlla by about 12:30, as on the Fast timing."
+  "text": "Balanced crosses the AP-7 past L'Ametlla de Mar and the Ebro delta 12:10–15:00, just as an orange wind warning starts (gusts up to 100 km/h, AEMET point forecast 85 km/h). Safe uses the same road, and waiting does not help because the wind gets stronger into the evening. Leave Valencia by about 08:00, skip the long Peñíscola stop and get past L'Ametlla before 11:00. Add a night only as a last resort."
  },
  "verdicts": {
   "bal": {
    "level": "wait",
-   "text": "Balanced crosses the AP-7 by L'Ametlla de Mar and the Ebro delta 12:10–15:00, just as gusts rise towards 85 km/h on the exposed motorway. Safe takes the same road, so waiting at Peñíscola does not help (the wind strengthens into the evening): instead cut the Peñíscola stop short and be past L'Ametlla by about 12:30, as on the Fast timing."
+   "text": "Balanced crosses the AP-7 past L'Ametlla de Mar and the Ebro delta 12:10–15:00, just as an orange wind warning starts (gusts up to 100 km/h, AEMET point forecast 85 km/h). Safe uses the same road, and waiting does not help because the wind gets stronger into the evening. Leave Valencia by about 08:00, skip the long Peñíscola stop and get past L'Ametlla before 11:00. Add a night only as a last resort."
   },
   "cine": {
-   "level": "watch",
-   "text": "Ebro delta stretch 11:10–12:45 is before the peak but under the yellow wind warning; later the Garraf cliff road (14:45–15:40) has gusts up to about 65 km/h at Sitges. If it is gusty or wet on the C-31, take the C-32 tunnels."
+   "level": "wait",
+   "text": "The Tarragona leg (11:10–12:45) crosses the Ebro delta and south Tarragona coast right as the orange wind warning starts at 12:00 (gusts up to 100 km/h), and Safe uses the same road. Leave Peñíscola by 10:00 so you are past L'Ametlla before 11:30. Garraf later has gusts up to 65 km/h; use the C-32 tunnels if it feels gusty."
   },
   "fast": {
    "level": "watch",
-   "text": "Fast runs the AP-7 09:00–13:05 and should clear the Ebro delta before the strongest wind (gusts about 45 km/h in the morning, yellow wind warning from 10:00). Do not dawdle; expect crosswinds near the delta."
+   "text": "Fast drives the AP-7 09:00–13:05 and passes the Ebro delta around 11:00, under the yellow warning (gusts about 45 km/h forecast, up to 80 km/h possible). Don't stop on the way: you must be past L'Ametlla de Mar before 12:00, when the orange warning starts. Expect crosswinds."
   },
   "safe": {
    "level": "wait",
-   "text": "Safe is the Balanced route, so it meets the same 80–85 km/h gusts on the AP-7 near L'Ametlla de Mar after 12:30. Leave Valencia early and skip the long Peñíscola break so you are past the delta before the wind peaks."
+   "text": "Safe is the Balanced route, so it meets the same orange warning (gusts up to 100 km/h) on the AP-7 near L'Ametlla de Mar after 12:00. Leave Valencia early and drive straight through so you pass the delta before 11:00."
   }
  }
 }

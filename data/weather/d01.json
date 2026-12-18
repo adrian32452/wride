@@ -4,64 +4,64 @@
  "forDate": "2026-12-19",
  "hot": [
   {
-   "id": "despeñaperros",
+   "id": "despenaperros",
    "level": "watch",
-   "note": "Wet autovía through the gorge: keep distance. If fog is thick at Córdoba, leave a little later.",
-   "what": "rain, 6–8 °C, gusts up to 45 km/h; fog/mist possible early",
+   "note": "Wet autovía through the gorge. Use headlights and keep your distance.",
+   "what": "fog clearing, light rain 0.2–0.8 mm/h, 10–11 °C, gusts 38–47 km/h",
    "when": "08:30"
   },
   {
    "id": "mancha",
    "level": "watch",
-   "note": "Crosswinds on the open plateau; slow down, both hands on the wheel.",
-   "what": "light rain, 4–13 °C at 1000 m, W wind 30–42 km/h, gusts 50–62 km/h; yellow wind warning from 12:00",
+   "note": "Crosswinds on the open plateau. Slow down.",
+   "what": "light rain, 5–11 °C at 1000 m, W 30–40 km/h, gusts 50–62 km/h; yellow wind warning from 12:00",
    "when": "10:05"
   },
   {
    "id": "jucar",
    "level": "watch",
-   "note": "Cine route only. No ice expected; descend slowly on the wet gorge road.",
-   "what": "showers, 5–14 °C, SW wind 35 km/h, gusts 60 km/h; yellow wind warning",
+   "note": "Cine route only. No ice expected. Go down the gorge road slowly.",
+   "what": "overcast, 9–11 °C, gusts 42–61 km/h, light rain around 13:00; yellow wind warning from 12:00",
    "when": "10:05"
   }
  ],
- "issued": "2026-12-18T06:45:00+01:00",
+ "issued": "2026-12-18T17:45:00+01:00",
  "legs": [
   {
    "kind": "mw",
-   "note": "Wet road; headlights on.",
+   "note": "If the fog in Córdoba is thick at 08:30, it lifts by about 08:00–09:00.",
    "precip": "light rain",
    "risk": "watch",
-   "sky": "mist, then overcast with rain",
+   "sky": "mist, then overcast with light rain",
    "t": "08:30",
-   "temp": "6–11",
+   "temp": "10–11",
    "to": "Despeñaperros",
-   "vis": "reduced in mist and spray early",
-   "wind": "SW 25 km/h, gusts to 45 km/h"
+   "vis": "reduced in fog and mist early",
+   "wind": "SW 15–20 km/h, gusts to 47 km/h"
   },
   {
    "kind": "mw",
-   "note": "Yellow wind warning on the plateau from 12:00; crosswinds.",
+   "note": "Yellow wind warning on the plateau from 12:00. Watch for crosswinds.",
    "precip": "light rain on and off",
    "risk": "watch",
    "sky": "overcast with light rain",
    "t": "10:05",
-   "temp": "5–13",
+   "temp": "5–12",
    "to": "Requena",
    "vis": "fair, spray",
-   "wind": "W 30–42 km/h, gusts 50–62 km/h"
+   "wind": "W 30–40 km/h, gusts 50–62 km/h"
   },
   {
    "kind": "main",
-   "note": "",
+   "note": "Yellow warning for gusts up to 80 km/h in inland Valencia 12:00–20:00, so expect gusts on the A-3 down from Requena.",
    "precip": "dry",
-   "risk": "ok",
-   "sky": "cloudy, high cloud",
+   "risk": "watch",
+   "sky": "partly cloudy",
    "t": "15:00",
-   "temp": "18–20",
+   "temp": "19–20",
    "to": "Valencia",
    "vis": "good",
-   "wind": "W 20–25 km/h, gusts to 42 km/h"
+   "wind": "SW 25–29 km/h"
   }
  ],
  "mode": "forecast",
@@ -70,72 +70,72 @@
    "name": "Córdoba",
    "precip": "about 1.3 mm in the morning",
    "role": "start",
-   "sky": "fog/mist early, then overcast with light rain 09–11",
-   "tmax": 14,
+   "sky": "fog until 07:00, mist at 08:00, light rain 09–11, then cloudy",
+   "tmax": 19,
    "tmin": 11,
-   "wind": "W 5–14 km/h, gusts to 26 km/h"
+   "wind": "W 5–10 km/h in the morning; SW 30 km/h, gusts 54 km/h by 18:00"
   },
   {
    "name": "Despeñaperros (Santa Elena)",
-   "precip": "rain likely (100%)",
+   "precip": "0.2–1 mm per hour; 4 mm at 12:00",
    "role": "scenic",
-   "sky": "overcast with rain, thunder possible later",
-   "tmax": 12,
-   "tmin": 6,
-   "wind": "SW 25 km/h, gusts 45 km/h morning, 60 km/h afternoon"
+   "sky": "fog early, then overcast with light rain; heavier rain around 12:00",
+   "tmax": 11,
+   "tmin": 10,
+   "wind": "SW 16–25 km/h, gusts 38–58 km/h"
   },
   {
    "name": "La Mancha plateau (Motilla del Palancar)",
-   "precip": "0.1–0.7 mm per hour",
+   "precip": "0.1–1 mm per hour",
    "role": "scenic",
-   "sky": "overcast with light rain",
+   "sky": "overcast with light rain, mist around 09:00",
    "tmax": 14,
    "tmin": 5,
-   "wind": "W/SW 30–42 km/h, gusts 50–62 km/h"
+   "wind": "W 30–42 km/h, gusts 47–66 km/h"
   },
   {
    "name": "Alcalá del Júcar",
-   "precip": "showers likely (85–100%)",
+   "precip": "0.2 mm",
    "role": "scenic",
-   "sky": "overcast with showers, thunder possible in the afternoon",
-   "tmax": 14,
-   "tmin": 5,
-   "wind": "SW 35 km/h, gusts 60 km/h"
+   "sky": "overcast, light rain around 13:00",
+   "tmax": 15,
+   "tmin": 9,
+   "wind": "W/SW 19–40 km/h, gusts 34–61 km/h"
   },
   {
    "name": "Valencia",
-   "precip": "dry in the afternoon; 50% chance of light rain later",
+   "precip": "dry",
    "role": "overnight",
-   "sky": "cloudy to high cloud, light rain possible in the evening",
-   "tmax": 21,
-   "tmin": 12,
-   "wind": "W 19–25 km/h, gusts to 42 km/h"
+   "sky": "partly cloudy to cloudy, fair late afternoon",
+   "tmax": 20,
+   "tmin": 13,
+   "wind": "SW 18–29 km/h"
   }
  ],
  "route": "bal",
- "source": "AEMET (yr.no page for Valencia was stale and discarded)",
- "summary": "A wet, breezy front crosses Andalucía and La Mancha: rain at Despeñaperros in the morning, light rain and west winds gusting 50–62 km/h on the La Mancha plateau, with a yellow wind warning there from midday. No snow or ice: it stays 4–14 °C and the snow level is 1300–1700 m.",
- "sunset": "Valencia around 17:40: high cloud and partly cloudy, about 18 °C; a soft, muted sunset rather than a clear one.",
+ "source": "AEMET hourly forecasts (yr.no for Valencia)",
+ "summary": "A wet, windy front crosses inland Spain: fog in Córdoba early, light rain on the A-4 and the La Mancha plateau, and west wind gusting 50–62 km/h from late morning under yellow wind warnings in La Mancha and inland Valencia. It stays 5–15 °C, so no ice or snow. Valencia is dry and mild.",
+ "sunset": "Valencia around 17:40: fair to partly cloudy and about 19 °C, a reasonable sunset.",
  "verdict": {
   "level": "watch",
-  "text": "Rain over Despeñaperros 08:30–10:05 (6–8 °C, gusts to 45 km/h), then light rain and gusts 50–62 km/h on the A-43/A-3 across La Mancha 10:05–14:15 under a yellow wind warning. Keep speed down on the open plateau, mind crosswinds on the W123."
+  "text": "Fog in Córdoba until about 08:00, then light rain over Despeñaperros (10–11 °C, gusts up to 47 km/h). On the A-43/A-3 across La Mancha 10:05–14:15 expect light rain and west wind gusting 50–62 km/h under a yellow wind warning from midday. No ice or snow. Keep speed down and watch for crosswinds."
  },
  "verdicts": {
   "bal": {
    "level": "watch",
-   "text": "Rain over Despeñaperros 08:30–10:05 (6–8 °C, gusts to 45 km/h), then light rain and gusts 50–62 km/h on the A-43/A-3 across La Mancha 10:05–14:15 under a yellow wind warning. Keep speed down on the open plateau, mind crosswinds on the W123."
+   "text": "Fog in Córdoba until about 08:00, then light rain over Despeñaperros (10–11 °C, gusts up to 47 km/h). On the A-43/A-3 across La Mancha 10:05–14:15 expect light rain and west wind gusting 50–62 km/h under a yellow wind warning from midday. No ice or snow. Keep speed down and watch for crosswinds."
   },
   "cine": {
    "level": "watch",
-   "text": "Rain at Despeñaperros, then gusts around 60 km/h and showers on the plateau and at Alcalá del Júcar (yellow wind warning, La Mancha albaceteña). No ice expected on the gorge road (5–14 °C); take it slowly if wet."
+   "text": "Light rain at Despeñaperros. Gusts of 55–61 km/h on the plateau and at Alcalá del Júcar from 11:00 (yellow wind warning). The gorge road stays 9–11 °C, so no ice, but it may be wet around 13:00. Take it slowly."
   },
   "fast": {
    "level": "watch",
-   "text": "Same as Balanced: rain at Despeñaperros, then gusts 50–62 km/h and light rain on the La Mancha plateau until about 15:00 (yellow wind warning). Drive steady, extra care with crosswinds."
+   "text": "Same roads as Balanced: light rain at Despeñaperros, then light rain and gusts of 50–62 km/h across La Mancha until about 15:00 (yellow wind warning from midday). Drive steadily and watch for crosswinds."
   },
   "safe": {
    "level": "watch",
-   "text": "Leaving at 10:00 misses the early fog at Córdoba but not the rain or the plateau wind: expect gusts near 60 km/h on the A-43/A-3 until about 16:30 under the yellow wind warning."
+   "text": "Leaving at 10:00 avoids the Córdoba fog but not the rain: light rain over Despeñaperros 10:00–11:35 (gusts to 51 km/h), then gusts of 55–66 km/h on the A-43/A-3 until about 16:30 under the yellow wind warning."
   }
  }
 }
