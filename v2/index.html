@@ -317,7 +317,10 @@ details > summary { cursor: pointer; min-height: 40px; display: flex; align-item
 #map .rd-mw { stroke: color-mix(in srgb, var(--k-mw) 55%, transparent); stroke-width: calc(.9px * var(--f, 1)); }
 #map .ctx-river { fill: none; stroke: #7aa3c2; stroke-width: calc(.6px * var(--f, 1)); opacity: .7; } #map .ctx-lake { fill: #9cbdd6; }
 #map .town circle { fill: var(--ink-2); } #map .town text { font: calc(9px * var(--f, 1)) var(--f-text); fill: var(--ink-2); }
-#map .town { display: none; } #map.zoomed .town.t0, #map.zoomed .town.t1 { display: inline; }
+#map .town { display: none; } #map .town.t0, #map .town.t1, #map.z2 .town.t2, #map.z3 .town.t3 { display: inline; }
+#map .town.t1 text { font-weight: 600; } #map .town.hid text { display: none; }
+#map .town text { font-size: calc(10.5px * var(--fl, 1)); paint-order: stroke; stroke: color-mix(in srgb, var(--panel) 80%, transparent); stroke-width: calc(2.6px * var(--fl, 1)); }
+#map .m-sleep text.m-city { fill: var(--ink); font: 700 calc(12.5px * var(--fl, 1)) var(--f-text); dominant-baseline: auto; paint-order: stroke; stroke: var(--panel); stroke-width: calc(3.2px * var(--fl, 1)); stroke-linejoin: round; }
 #map .r-base { fill: none; stroke: var(--needle); stroke-width: calc(3px * var(--f, 1)); stroke-linejoin: round; stroke-linecap: round; }
 #map .r-local { stroke-dasharray: calc(5px * var(--f, 1)) calc(4px * var(--f, 1)); }
 #map .r-day { opacity: .9; }
@@ -1551,12 +1554,12 @@ function buildMap() {
   }
   const sleeps = new Map();
   for (const D of DAYS) for (const st of D.stops) if (st.t === 'sleep' || st.t === 'end' || (st.t === 'start' && D.d === 1)) {
-    const k = st.xy.join(','); if (!sleeps.has(k)) sleeps.set(k, { xy: st.xy, days: [], start: st.t === 'start' });
+    const k = st.xy.join(','); if (!sleeps.has(k)) sleeps.set(k, { xy: st.xy, days: [], start: st.t === 'start', n: st.n });
     if (st.t !== 'start') sleeps.get(k).days.push(D.d);
   }
   for (const g of sleeps.values()) {
     const lab = g.start ? 'S' : g.days.length > 1 ? `${DL(g.days[0])}–${DL(g.days[g.days.length - 1])}` : DL(g.days[0]);
-    s += `<g class="m-sleep" data-open="${g.start ? 1 : g.days[0]}" data-days=" ${g.start ? 1 : ''} ${g.days.join(' ')} ${g.days.map(x => x + 1).join(' ')} " role="button" tabindex="0"><circle data-r0="${lab.length > 2 ? 11 : 8.5}" cx="${g.xy[0]}" cy="${g.xy[1]}" r="${lab.length > 2 ? 11 : 8.5}"/><text x="${g.xy[0]}" y="${g.xy[1]}">${lab}</text></g>`;
+    s += `<g class="m-sleep" data-open="${g.start ? 1 : g.days[0]}" data-days=" ${g.start ? 1 : ''} ${g.days.join(' ')} ${g.days.map(x => x + 1).join(' ')} " role="button" tabindex="0"><circle data-r0="${lab.length > 2 ? 11 : 8.5}" cx="${g.xy[0]}" cy="${g.xy[1]}" r="${lab.length > 2 ? 11 : 8.5}"/><text x="${g.xy[0]}" y="${g.xy[1]}">${lab}</text><text class="m-city" x="${g.xy[0]}" y="${g.xy[1]}">${esc(T(g.n))}</text></g>`;
   }
   s += `<g class="me" id="me"></g>`;
   return s;
@@ -1565,15 +1568,17 @@ const mapF = () => { const m = document.getElementById('map'); return m && m._f 
 const ZREF = 300;   // map width (in map units) at which labels and markers have their design size
 function setVB(v) {
   mapVB = v; const m = $('#map'); if (!m) return;
-  m.setAttribute('viewBox', v.map(x => x.toFixed(1)).join(' ')); m.classList.toggle('zoomed', v[2] < MAP.W * .45);
+  m.setAttribute('viewBox', v.map(x => x.toFixed(1)).join(' ')); m.classList.toggle('zoomed', v[2] < MAP.W * .45); if (m.clientWidth) m.style.setProperty('--fl', (v[2] / m.clientWidth).toFixed(4)); m.classList.toggle('z2', v[2] < 420); m.classList.toggle('z3', v[2] < 150);
   const f = Math.max(0.08, Math.min(1, v[2] / ZREF));
-  if (m._f !== f) { m._f = f; m.style.setProperty('--f', f.toFixed(3)); m.querySelectorAll('[data-r0]').forEach(c => c.setAttribute('r', (+c.dataset.r0 * f).toFixed(2))); placeLabels(m); }
+  if (m._f !== f) { m._f = f; m.style.setProperty('--f', f.toFixed(3)); m.querySelectorAll('[data-r0]').forEach(c => c.setAttribute('r', (+c.dataset.r0 * f).toFixed(2))); }
+  clearTimeout(m._pl); m._pl = setTimeout(() => placeLabels(m), 90);
 }
 /* put each stop name of the selected day where it neither hits another name nor runs off the map */
 function placeLabels(m) {
-  const texts = [...m.querySelectorAll('.r-day.sel .m-name')]; if (!texts.length) return;
+  if (!m) return;
+  const texts = [...m.querySelectorAll('.m-sleep text.m-city')].concat([...m.querySelectorAll('.r-day.sel .m-name')]);
   const [vx, vy, vw, vh] = mapVB, boxes = [];
-  const marks = [...m.querySelectorAll('.m-sleep.sel circle')].map(c => { const r = +c.getAttribute('r'); return { x: +c.getAttribute('cx') - r, y: +c.getAttribute('cy') - r, width: 2 * r, height: 2 * r }; });
+  const marks = [...m.querySelectorAll(m.classList.contains('dim') ? '.m-sleep.sel circle' : '.m-sleep circle')].map(c => { const r = +c.getAttribute('r'); return { x: +c.getAttribute('cx') - r, y: +c.getAttribute('cy') - r, width: 2 * r, height: 2 * r }; });
   const hit = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
   const POS = [['0.8em', '-0.6em', 'start'], ['0.8em', '1.3em', 'start'], ['-0.8em', '-0.6em', 'end'], ['-0.8em', '1.3em', 'end'], ['0', '-1.1em', 'middle'], ['0', '1.8em', 'middle']];
   for (const t of texts) {
@@ -1587,7 +1592,21 @@ function placeLabels(m) {
       if (score === 0) break;
     }
     if (!best) continue;
+    if (t.classList.contains('m-city')) { const hide = bestScore >= 1000 && !t.closest('.sel'); t.style.visibility = hide ? 'hidden' : ''; if (hide) continue; }
     t.setAttribute('dx', best[0]); t.setAttribute('dy', best[1]); t.style.textAnchor = best[2]; boxes.push(best[3]);
+  }
+  // towns, biggest first: hide a name that would hit a label already placed, a marker or another town
+  const vis = [...m.querySelectorAll('.town')].filter(g => g.getClientRects().length || getComputedStyle(g).display !== 'none');
+  vis.sort((a, b) => a.className.baseVal.localeCompare(b.className.baseVal));
+  for (const g of vis) {
+    g.classList.remove('hid'); const tx = g.querySelector('text'), c = g.querySelector('circle');
+    if (getComputedStyle(g).display === 'none') continue;
+    const cx = +c.getAttribute('cx'), cy = +c.getAttribute('cy');
+    if (cx < vx || cx > vx + vw || cy < vy || cy > vy + vh) continue;
+    const b = tx.getBBox(); if (!b.width) continue;
+    const bb = { x: b.x, y: b.y, width: b.width, height: b.height };
+    if (boxes.some(o => hit(o, bb)) || marks.some(o => hit(o, bb))) { g.classList.add('hid'); continue; }
+    boxes.push(bb);
   }
 }
 function dayVB(d) {
@@ -1660,7 +1679,8 @@ function fillCtx() {
   const CLS = { motorway: 'mw', main: 'main', minor: 'minor', ferry: 'ferry' };
   ctx.innerHTML = `<path class="ctx-lake" d="${X.lakes}"/><path class="ctx-river" d="${X.rivers}"/>` +
     (X.roadGroups || []).filter(r => r.c === 'motorway' || r.c === 'main').map(r => `<path class="rd rd-${CLS[r.c]}" d="${r.d}"/>`).join('') +
-    (X.towns || []).filter(t => t.t <= 1 && !DAYS.some(D => D.stops.some(s => Math.abs(s.xy[0] - t.xy[0]) < 3 && Math.abs(s.xy[1] - t.xy[1]) < 3))).map(t => `<g class="town t${t.t}"><circle data-r0="1.4" cx="${t.xy[0]}" cy="${t.xy[1]}" r="${(1.4 * mapF()).toFixed(2)}"/><text x="${t.xy[0]}" y="${t.xy[1]}" dx="0.5em" dy="0.35em">${esc(T(t.n))}</text></g>`).join('');
+    (X.towns || []).filter(t => t.t <= 3 && !DAYS.some(D => D.stops.some(s => Math.abs(s.xy[0] - t.xy[0]) < 3 && Math.abs(s.xy[1] - t.xy[1]) < 3))).map(t => `<g class="town t${t.t}"><circle data-r0="1.4" cx="${t.xy[0]}" cy="${t.xy[1]}" r="${(1.4 * mapF()).toFixed(2)}"/><text x="${t.xy[0]}" y="${t.xy[1]}" dx="0.5em" dy="0.35em">${esc(T(t.n))}</text></g>`).join('');
+  placeLabels(document.getElementById('map'));
 }
 let WHERE = { ll: null };
 function drawMe() {
